@@ -1,0 +1,9 @@
+# fwd-label-prom (lea-j-simon) local ignores
+bin/
+*.test
+.DS_Store
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
