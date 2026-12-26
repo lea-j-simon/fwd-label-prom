@@ -1,0 +1,1 @@
+Reads port-forwarding k8s manifest label rows from a CSV stream, deduplicates adjacent entries, and emits Prometheus gauge metrics.
